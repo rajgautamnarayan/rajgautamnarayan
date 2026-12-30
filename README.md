@@ -1,7 +1,7 @@
 # Gautam Kumar
 
 **AI Engineer · Software Engineer**  
-B.Sc. (Honours), Data Science & Artificial Intelligence · **IIT Guwahati** · Class of 2027
+ Data Science & Artificial Intelligence · **IIT Guwahati** · Class of 2027
 
 ![Abstract system traces converging from multiple inputs into a connected network](assets/systems-trace.svg)
 
